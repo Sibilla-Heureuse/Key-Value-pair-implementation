@@ -2,15 +2,11 @@ import java.util.Objects;
 
 public class Pair<K, V> {
 
-    // Generic fields (Encapsulation)
+
     private final K key;
     private final V value;
 
-    // Constructor with validation (Bonus #1)
     public Pair(K key, V value) {
-        if (key == null) {
-            throw new IllegalArgumentException("Key cannot be null!");
-        }
         this.key = key;
         this.value = value;
     }
@@ -46,3 +42,4 @@ public class Pair<K, V> {
     public int hashCode() {
         return Objects.hash(key, value);
     }
+}

@@ -9,7 +9,7 @@ public class Main {
         System.out.println("Pair 2: " + pair2);
 
         // Bonus: using factory method
-        Pair<String, Double> pair3 = Pair.create("Price", 19.99);
+        Pair<String, Double> pair3 = Pair.create("Price", 19.90);
         System.out.println("Pair 3: " + pair3);
 
         // Bonus: equals test
